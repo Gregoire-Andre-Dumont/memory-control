@@ -1,0 +1,14 @@
+torch
+torchvision
+opencv-python-headless
+numpy
+decord
+timm               
+transformers    
+huggingface-hub
+safetensors
+hydra-core
+omegaconf
+scikit-learn
+matplotlib
+tqdm

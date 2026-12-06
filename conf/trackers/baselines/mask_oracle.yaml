@@ -1,0 +1,20 @@
+tracker:
+  _target_: src.modules.baselines.mask_oracle.MaskOracle
+  iou_threshold: 0.2
+  use_mask_iou: False
+  model:
+    _target_: src.modules.samara_model.SamaraModel
+    sam_model_path: tm/sam_large.pt
+    crop_resize: 512
+    pad_ratio: 1.0
+
+  main_memory:
+    _target_: src.modules.memories.main_memory.MainMemory
+    max_memory_history: 6
+    max_pointer_history: 6
+
+experiment:
+  _target_: src.experiments.tracking_experiment.TrackingExperiment
+  resolution: 1024
+  experiment_name: mask oracle
+  video_path: data/visualize
